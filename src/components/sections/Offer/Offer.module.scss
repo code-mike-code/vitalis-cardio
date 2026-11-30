@@ -327,6 +327,12 @@ $offer-pricing-fs:       clamp(1.6rem, 3.5vw, 3.8rem);
   min-height: 0;
 }
 
+.priceNote {
+  font-size: $font-size-sm;
+  color: rgba(255, 255, 255, 0.6);
+  padding-bottom: $spacing-sm;
+}
+
 .priceList {
   list-style: none;
   padding-bottom: $spacing-md;

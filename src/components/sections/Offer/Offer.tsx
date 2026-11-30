@@ -40,6 +40,7 @@ function Offer() {
         return {
           ...section,
           subtitle: secTr?.subtitle ?? section.subtitle,
+          note: secTr?.note ?? section.note,
           items: section.items.map((item, ii) => ({
             ...item,
             name: secTr?.items?.[ii]?.name ?? item.name,
@@ -240,6 +241,9 @@ function Offer() {
                           className={styles.accordionBody}
                         >
                           <div className={styles.accordionBodyInner}>
+                            {section.note && (
+                              <p className={styles.priceNote}>{section.note}</p>
+                            )}
                             <ul className={styles.priceList}>
                               {section.items.map((item) => (
                                 <li key={item.name} className={styles.priceItem}>

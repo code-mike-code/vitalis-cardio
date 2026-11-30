@@ -104,6 +104,7 @@ export interface PricingItem {
 export interface PricingSection {
   subtitle: string
   slug?: string
+  note?: string
   items: PricingItem[]
 }
 
@@ -113,6 +114,7 @@ export interface LocalizedPricingItem {
 
 export interface LocalizedPricingSection {
   subtitle?: string
+  note?: string
   items?: LocalizedPricingItem[]
 }
 
